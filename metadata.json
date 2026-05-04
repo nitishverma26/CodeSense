@@ -1,0 +1,6 @@
+{
+  "name": "LocalScope: AI Code Explainer",
+  "description": "A rule-based code analysis tool that uses AST parsing to provide human-readable explanations of programming logic without external APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
